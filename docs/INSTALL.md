@@ -11,19 +11,19 @@ LogLens is a simple program; it does not require any additional installs, pip, o
 
 ## Downloading LogLens
 
-To download LogLens, first navigate to the main page of this repository on GitHub (link). Then, look for the green “code” button at the top of this main page and select the “Download ZIP” to download a `.zip` file of this repository. This file will most likely appear in the downloads folder; locate the file, then extract it. 
+To download LogLens, first [navigate to the main page of this repository on GitHub](/). Then, look for the green “code” button at the top of this main page and select the “Download ZIP” to download a `.zip` file of this repository. This file will most likely appear in the downloads folder; locate the file, then extract it. 
 
 Once you have extracted the zip file, you can move the resulting folder to any place you like – but remember this location, as you will need it later. Before moving onto the next step, verify that the repository (folder) contains a file named `loglens.py`, and that you know the location of this folder in your terminal. Locating folders in your terminal depends on the machine, though generally there is a way to “copy absolute path” in your machine’s file manager. This path can be pasted into the terminal, and using `cd`, it should take you to the top level of the LogLens repository.
 
 ## Sample log test
 
-To ensure your installation of LogLens is correct and that you have navigated to the correct folder, we recommend running the check below. This repository contains a sample log file, located at `./data/sample_logs.csv` (link). We will use this sample file to run the check. Type the following command in your terminal, ensuring that your terminal is currently at the LogLens repository root:
+To ensure your installation of LogLens is correct and that you have navigated to the correct folder, we recommend running the check below. This repository contains a sample log file, relative to the repository root, it is located at [./data/sample_logs.csv](../data/sample_logs.csv). We will use this sample file to run the check. Type the following command in your terminal, ensuring that your terminal is currently at the LogLens repository root:
 
 ```bash
 PYTHON loglens.py —file data/sample_logs.csv
 ```
 
-where `PYTHON` is the command used to run Python. Depending on the machine, this command may be `python3`, `python`, or `py`. If this command outputs some kind of error, it is usually because your terminal is at the wrong location — see Common issues and support (link) below. This is what you will see if the script ran correctly:
+where `PYTHON` is the command used to run Python. Depending on the machine, this command may be `python3`, `python`, or `py`. If this command outputs some kind of error, it is usually because your terminal is at the wrong location — see [Common issues and support](#common-issues-and-support) below. This is what you will see if the script ran correctly:
 
 ```text
 Records matching ALL: 6
@@ -46,7 +46,7 @@ PYTHON loglens.py —file PATH/FILE.csv —level ERROR
 
 where `PYTHON` is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name). If you copied the log file to the LogLens repository root, you can remove the `PATH/` in the command. In this example, `—file PATH/FILE.csv` specifies the file being run, and`—level ERROR` tells LogLens to only count logs with the log level of `ERROR`. `ERROR` can be replaced with either `INFO` or `WARN` to respectively count those log levels instead, and `—level ERROR` can be removed entirely to count all logs!  However, `—file`, `PATH`, and `FILE.csv` are all required arguments (unless the log file is in the LogLens repository root, then `PATH` should be excluded as well).
 
-That is all you need to know to fully use LogLens. We hope you find this tool useful! If you encounter any bugs or issues, please refer to Common issues and support (link) below.
+That is all you need to know to fully use LogLens. We hope you find this tool useful! If you encounter any bugs or issues, please refer to [Common issues and support](#common-issues-and-support) right below this text.
 
 ## Common issues and support
 

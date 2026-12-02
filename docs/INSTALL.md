@@ -46,6 +46,12 @@ PYTHON loglens.py —file PATH/FILE.csv —level ERROR
 
 where `PYTHON` is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name). If you copied the log file to the LogLens repository root, you can remove the `PATH/` in the command. In this example, `—file PATH/FILE.csv` specifies the file being run, and`—level ERROR` tells LogLens to only count logs with the log level of `ERROR`. `ERROR` can be replaced with either `INFO` or `WARN` to respectively count those log levels instead, and `—level ERROR` can be removed entirely to count all logs!  However, `—file`, `PATH`, and `FILE.csv` are all required arguments (unless the log file is in the LogLens repository root, then `PATH` should be excluded as well).
 
+As a final reference, here is how I would run my own data, but do not run this on your own machine as it is just an example:
+
+```bash
+python loglens.py --file /Users/Alex/Desktop/system-log.csv --level ERROR
+```
+
 That is all you need to know to fully use LogLens. We hope you find this tool useful! If you encounter any bugs or issues, please refer to [Common issues and support](#common-issues-and-support) right below this text.
 
 ## Common issues and support

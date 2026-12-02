@@ -29,7 +29,7 @@ where `PYTHON` is the command used to run Python. Depending on the machine, this
 Records matching ALL: 6
 ```
 
-If you ran the test and received the above output, you are encouraged to move onto the next step.
+LogLens was not supplied a `-level` parameter, so it printed the total number of logs in the file. If you ran the test and received the above output, you are encouraged to move onto the next step.
 
 ## Run LogLens on your files
 
@@ -44,7 +44,7 @@ If all points above have been successfully checked, you are well on your way to 
 PYTHON loglens.py —file PATH/FILE.csv —level ERROR
 ```
 
-where `PYTHON` is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name). If you copied the log file to the LogLens repository root, you can remove the `PATH/` in the command. In this example, `—file PATH/FILE.csv` specifies the file being run, and`—level ERROR` tells LogLens to only count logs with the log level of `ERROR`. `ERROR` can be replaced with either `INFO` or `WARN` to respectively count those log levels instead, and `—level ERROR` can be removed entirely to count all logs!  However, `—file`, `PATH`, and `FILE.csv` are all required arguments (unless the log file is in the LogLens repository root, then `PATH` should be excluded as well).
+where `PYTHON` is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name). If you copied the log file to the LogLens repository root, you can remove the `PATH/` in the command. In this example, `—file PATH/FILE.csv` specifies the file being run, and `—level ERROR` tells LogLens to only count logs with the log level of `ERROR`. `ERROR` can be replaced with either `INFO` or `WARN` to respectively count those log levels instead, and `—level ERROR` can be removed entirely to count all logs!  However, `—file`, `PATH`, and `FILE.csv` are all required arguments (unless the log file is in the LogLens repository root, then `PATH` should be excluded as well).
 
 As a final reference, here is how I would run my own data, but do not run this on your own machine as it is just an example:
 

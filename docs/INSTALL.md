@@ -54,8 +54,10 @@ If you encounter a `FileNotFoundError`, then you are likely searching for LogLen
  
 LogLens may also raise errors regarding column headers and arguments. Ensure that your CSV file only contains headers named `timestamp`, `level`, and `message` in lowercase, and in order. Additionally, LogLens must be run with the `—file` argument, or the program will return an error. If using the `—level` argument ensure you add one of `INFO`, `WARN`, and `ERROR` in uppercase. A basic command would look like this (but when running this command, make sure you are in LogLens’s repository root!):
 
-`PYTHON loglens.py —file PATH/FILE.csv`
+```bash
+PYTHON loglens.py —file PATH/FILE.csv
+```
 
-where `PYTHON is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name).
+where `PYTHON` is the command used to run Python, `PATH` is the file path to your log file, and `FILE` is the filename of your log file (excluding the .csv in the name).
  
 If none of the solutions above have worked, you are encouraged to open a Public GitHub issue to ask for support. To protect your privacy, please do not attach your original CSV data. Instead, keeping the headers while replacing the contents of the file with a small amount of test data is encouraged. Additionally, when posting an issue, please provide a description of the problem, or we may not know how we can help you.

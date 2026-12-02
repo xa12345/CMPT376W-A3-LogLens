@@ -4,7 +4,7 @@ LogLens is a local command-line Python script that counts records in a CSV (log)
 
 ## Quick start
 
-This is a quick start guide for experienced users — for a detailed install guide with examples, see [INSTALL.md](./docs/INSTALL.md).
+This is a quick start guide for experienced or highly technical users — for a detailed install guide with examples, see [INSTALL.md](./docs/INSTALL.md).
 
 Python version 3.10 or higher is required to successfully run LogLens. LogLens does not have any other dependencies; any device that can run Python should be able to run LogLens. To run LogLens, first navigate to the top level of its repository. Then, run `loglens.py`:
 
@@ -20,5 +20,4 @@ If you have any problems with the installation of LogLens, please follow the ins
 
 ## Contact
 
-Email: (maintainer’s email here)
-(add more contacts if required)
+Email: (maintainer’s email here, add more contacts if required)
